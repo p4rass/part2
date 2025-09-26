@@ -1,0 +1,15 @@
+{
+  "model_type": "LSTM",
+  "features": [
+    "distance_km",
+    "time_of_day",
+    "day_of_week",
+    "is_peak_hour",
+    "weather_code",
+    "traffic_density",
+    "num_stops",
+    "avg_stop_time"
+  ],
+  "is_trained": true,
+  "timestamp": "2025-09-26T21:33:33.507337"
+}
